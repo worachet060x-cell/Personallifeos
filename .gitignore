@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+*.sql.bak
+.DS_Store
+Thumbs.db
+running-milestone-1.patch
+running-milestone-2.patch
+# ภาพหน้าจอการวิ่ง (ข้อมูลส่วนตัว ห้าม commit)
+storage/
